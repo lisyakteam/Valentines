@@ -1,0 +1,4 @@
+name: Valentines
+version: '1.0'
+main: me.junioraww.valentines.Main
+api-version: '1.21'
