@@ -1,0 +1,55 @@
+{
+  "model": {
+    "type": "minecraft:select",
+    "property": "minecraft:custom_model_data",
+    "index": 0,
+    "cases": [
+      {
+        "when": "candy",
+        "model": {
+          "type": "minecraft:select",
+          "property": "minecraft:custom_model_data",
+          "index": 1,
+          "cases": [
+            {
+              "when": "orange",
+              "model": {
+                "type": "minecraft:model",
+                "model": "coffee:item/valentines/orange_candy"
+              }
+            },
+            {
+              "when": "brown",
+              "model": {
+                "type": "minecraft:model",
+                "model": "coffee:item/valentines/brown_candy"
+              }
+            },
+            {
+              "when": "pink",
+              "model": {
+                "type": "minecraft:model",
+                "model": "coffee:item/valentines/pink_candy"
+              }
+            },
+            {
+              "when": "purple",
+              "model": {
+                "type": "minecraft:model",
+                "model": "coffee:item/valentines/eternal_lollypop"
+              }
+            }
+          ],
+          "fallback": {
+            "type": "minecraft:model",
+            "model": "minecraft:item/cookie"
+          }
+        }
+      }
+    ],
+    "fallback": {
+      "type": "minecraft:model",
+      "model": "minecraft:item/cookie"
+    }
+  }
+}

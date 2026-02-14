@@ -1,16 +1,13 @@
 package me.junioraww.valentines.listeners;
 
-import io.papermc.paper.datacomponent.DataComponentType;
 import io.papermc.paper.datacomponent.DataComponentTypes;
 import io.papermc.paper.datacomponent.item.Consumable;
 import io.papermc.paper.datacomponent.item.consumable.ConsumeEffect;
 import io.papermc.paper.datacomponent.item.consumable.ItemUseAnimation;
 import net.kyori.adventure.key.Key;
 import net.kyori.adventure.text.Component;
-import net.kyori.adventure.text.format.Style;
 import net.kyori.adventure.text.format.TextDecoration;
 import net.kyori.adventure.text.minimessage.MiniMessage;
-import org.bukkit.Bukkit;
 import org.bukkit.Material;
 import org.bukkit.Particle;
 import org.bukkit.Sound;
@@ -203,7 +200,7 @@ public class CandyCraft implements Listener {
       meta.customName(Component.text(name).decoration(TextDecoration.ITALIC, false));
       if (isEternal) {
         var c1 = MiniMessage.miniMessage()
-                .deserialize("<gradient:orange:yellow>Соси хоть круглый год, все равно не станет меньше!");
+                .deserialize("<!i><gradient:gold:yellow>Соси хоть круглый год, все равно не станет меньше!");
         meta.lore(List.of(c1));
       }
 

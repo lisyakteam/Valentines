@@ -22,8 +22,11 @@ public class EternalCandyListener implements Listener {
     || !identifiers.getFirst().equals("candy")
     || !identifiers.get(1).equals("purple")) return;
 
+    var candy = item.clone();
+    candy.setAmount(1);
+
     Bukkit.getScheduler().runTask(Main.getPlugin(), () ->
-            event.getPlayer().getInventory().addItem(item.clone())
+            event.getPlayer().getInventory().addItem(candy)
     );
   }
 }

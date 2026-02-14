@@ -1,0 +1,9 @@
+{
+    "pack": {
+        "description": "Candy boxes & More",
+        "pack_format": 69,
+        "min_format": [15, 0],
+        "max_format": [1000, 0],
+        "supported_formats": [15, 1000]
+    }
+}
